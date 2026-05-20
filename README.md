@@ -1,10 +1,10 @@
 # HDM-CartoCSS
 
-The HDM rendering is a Carto project, focusing on the [Humanitarian Data Model](http://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags).
+The HDM rendering is a Carto project, focusing on the [Humanitarian Data Model](https://wiki.openstreetmap.org/wiki/Humanitarian_OSM_Tags).
 
-Preview: http://map.hotosm.org
+Preview: https://map.hotosm.org
 
-Compare: http://map.hotosm.org/compare.html
+Compare: https://map.hotosm.org/compare.html
 
 
 ## Install

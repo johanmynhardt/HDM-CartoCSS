@@ -690,4 +690,4 @@ metatile: 8
 attribution: 'Data © OpenStreetMap (and) contributors under ODbL 1.0'
 description: ''
 name: hdm
-compareUrl: 'http://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'
+compareUrl: 'https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png'

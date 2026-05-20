@@ -2,7 +2,7 @@ An OpenStreetMap rendering dedicated to the humanitarian and
 development data model.
 
 Created by Yohan Boniface <ybon@openstreetmap.fr> and contributors
-for the Humanitarian OpenStreetMap Team (<http://hotosm.org>).
+for the Humanitarian OpenStreetMap Team (<https://hotosm.org>).
 
 This software and associated documentation files (the "Software") is
 released under the CC0 Public Domain Dedication, version 1.0, as
@@ -13,4 +13,4 @@ distributed WITHOUT ANY WARRANTY.
 
 If you did not receive a copy of the CC0 Public Domain Dedication
 along with the Software, see
-<http://creativecommons.org/publicdomain/zero/1.0/>
+<https://creativecommons.org/publicdomain/zero/1.0/>

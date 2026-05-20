@@ -2,11 +2,15 @@
 <html>
 <head>
   <title>HDM Compare</title>
-  <link rel="stylesheet" href="http://cdn.leafletjs.com/leaflet-0.5/leaflet.css" />  
-  <link rel="stylesheet" href="http://yohanboniface.github.io/Leaflet.EditInOSM/Leaflet.EditInOSM.css" />  
-  <script src="http://cdn.leafletjs.com/leaflet-0.5/leaflet.js"></script>
-  <script src="http://mlevans.github.io/leaflet-hash/javascripts/leaflet-hash.js"></script>
-  <script src="http://yohanboniface.github.io/Leaflet.EditInOSM/Leaflet.EditInOSM.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+  <link rel="stylesheet" href="https://yohanboniface.github.io/Leaflet.EditInOSM/Leaflet.EditInOSM.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+  <script src="https://mlevans.github.io/leaflet-hash/javascripts/leaflet-hash.js"></script>
+  <script src="https://yohanboniface.github.io/Leaflet.EditInOSM/Leaflet.EditInOSM.js"></script>
   <style type='text/css'>
       body { margin:0; padding:0; }
       #map-hdm { position:absolute; top:0; bottom:0; width:50%; }
@@ -29,9 +33,9 @@
 <script>
 var startPoint = [19.6718, -72.1304];
 var mapHDM = L.map('map-hdm', {zoomControl:false}).setView(startPoint, 13);
-L.tileLayer('http://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {maxZoom: 20}).addTo(mapHDM);
+L.tileLayer('https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png', {maxZoom: 20}).addTo(mapHDM);
 var map2U = L.map('map-2u', {zoomControl: false,editInOSMControl:true}).setView(startPoint, 13);
-L.tileLayer('http://{s}.layers.openstreetmap.fr/2u/{z}/{x}/{y}.png', {maxZoom: 20}).addTo(map2U);
+L.tileLayer('https://{s}.layers.openstreetmap.fr/2u/{z}/{x}/{y}.png', {maxZoom: 20}).addTo(map2U);
 var hashHDM = new L.Hash(mapHDM);
 var hash2U = new L.Hash(map2U);
 </script>
